@@ -1,0 +1,75 @@
+{
+ "name": "Supercell Hub",
+ "short_name": "Supercell Hub",
+ "description": "Tous mes sites Supercell au même endroit.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#140a2b",
+ "theme_color": "#140a2b",
+ "lang": "fr",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Quêtes Super Créateur",
+   "short_name": "Quêtes Super",
+   "url": "./?open=0",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Rewards Supercell",
+   "short_name": "Rewards Supercell",
+   "url": "./?open=1",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Fire Shop Bot",
+   "short_name": "Fire Shop",
+   "url": "./?open=2",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Objets Clash of Clans",
+   "short_name": "Objets Clash",
+   "url": "./?open=3",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  }
+ ]
+}
